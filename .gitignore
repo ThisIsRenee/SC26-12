@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.mineru-venv/
+.pytest_cache/
+.coverage
+data/input/annual_reports/
+data/input/manual_reports/*
+!data/input/manual_reports/.gitkeep
+data/working/
+data/output/
+logs/
+scripts/mysql_env.local.cmd
+tools/mysql/*.zip
+.DS_Store
+Thumbs.db
+~$*
